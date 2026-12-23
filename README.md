@@ -32,13 +32,22 @@
 <summary><h3 style="color: #ffffffff;">📔 My Top Repositories</h3></summary>
 
 <p align="left">
- <a href="https://github.com/DarkBlue-E/Computer-Science-SBA-School-For-Schools-Jamaica"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=DarkBlue-E&repo=Computer-Science-SBA-School-For-Schools-Jamaica&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" alt="readme-typing-svg"></a>
-  </p>
-
-<!-- Link to all mu repos-->
-<a href="https://github.com/DarkBlue-E?tab=repositories"><img alt="All Repositories" title="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repos-1F222E?style=for-the-badge&logoColor=white&logo=repo"/></a>
-</details>
-
+  <a href="https://github.com/DarkBlue-E/Cybersecurity-Projects">
+    <img width="278"
+      src="https://github-stats-extended.vercel.app/api/pin/?username=DarkBlue-E&repo=Cybersecurity-Projects&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
+      alt="repo pin">
+  </a>
+  <a href="https://github.com/DarkBlue-E/Computer-Science-SBA-School-For-Schools-Jamaica">
+    <img width="278"
+      src="https://github-stats-extended.vercel.app/api/pin/?username=DarkBlue-E&repo=Computer-Science-SBA-School-For-Schools-Jamaica&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
+      alt="repo pin">
+  </a>
+  <a href="https://github.com/DarkBlue-E/Computer-Science-SBA-Prison-System">
+    <img width="278"
+      src="https://github-stats-extended.vercel.app/api/pin/?username=DarkBlue-E&repo=Computer-Science-SBA-Prison-System&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
+      alt="repo pin">
+  </a>
+</p>   
 
 
 <h1></h1>
