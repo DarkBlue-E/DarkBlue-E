@@ -23,7 +23,7 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/paul-duncanson"><img width="32px" alt="LinkedIn" title="LinkedIn" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/linkedin.png"/></a>
-<a href="paul.e.duncanson12@gmail.com"><img width="32px" alt="Gmail" title="Gmail" src="https://img.icons8.com/?size=100&id=qyRpAggnV0zH&format=png&color=000000"></a>
+<a href= "mailto: paul.e.duncanson12@gmail.com"><img width="32px" alt="Gmail" title="Gmail" src="https://img.icons8.com/?size=100&id=qyRpAggnV0zH&format=png&color=000000"></a>
 <a href=""><img width="32px" alt="TryHackMe" title="TryHackMe" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tryhackme.png"></a>
 
 ---
