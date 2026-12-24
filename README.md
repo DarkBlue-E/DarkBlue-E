@@ -33,17 +33,17 @@
 <p align="left">
   <a href="https://github.com/DarkBlue-E/Cybersecurity-Projects">
     <img width="278"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=DarkBlue-E&repo=Cybersecurity-Projects&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
+      src="https://github-stats-extended.vercel.app/api/pin/?username=DarkBlue-E&repo=Cybersecurity-Projects&theme=react&bg_color=1F222E&title_color=FFD700&hide_border=true&icon_color=FFD700&show_icons=false"
       alt="repo pin">
   </a>
   <a href="https://github.com/DarkBlue-E/Computer-Science-SBA-School-For-Schools-Jamaica">
     <img width="278"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=DarkBlue-E&repo=Computer-Science-SBA-School-For-Schools-Jamaica&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
+      src="https://github-stats-extended.vercel.app/api/pin/?username=DarkBlue-E&repo=Computer-Science-SBA-School-For-Schools-Jamaica&theme=react&bg_color=1F222E&title_color=FFD700&hide_border=true&icon_color=FFD700&show_icons=false"
       alt="repo pin">
   </a>
   <a href="https://github.com/DarkBlue-E/Computer-Science-SBA-Prison-System">
     <img width="278"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=DarkBlue-E&repo=Computer-Science-SBA-Prison-System&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
+      src="https://github-stats-extended.vercel.app/api/pin/?username=DarkBlue-E&repo=Computer-Science-SBA-Prison-System&theme=react&bg_color=1F222E&title_color=FFD700&hide_border=true&icon_color=FFD700&show_icons=false"
       alt="repo pin">
   </a>
 </p>
