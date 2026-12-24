@@ -30,7 +30,6 @@
 <!-- Top Repositories-->
 <details open>
 <summary><h3 style="color: #ffffffff;">📔 My Top Repositories</h3></summary>
-
 <p align="left">
   <a href="https://github.com/DarkBlue-E/Cybersecurity-Projects">
     <img width="278"
@@ -47,9 +46,11 @@
       src="https://github-stats-extended.vercel.app/api/pin/?username=DarkBlue-E&repo=Computer-Science-SBA-Prison-System&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
       alt="repo pin">
   </a>
-</p>   
+</p>
+</details>
 
-
+<!-- Link to all my repos-->
+<a href="https://github.com/DarkBlue-E?tab=repositories"><img alt="All Repositories" title="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repos-1F222E?style=for-the-badge&logoColor=white&logo=repo"/></a>   
 <h1></h1>
 
 <!-- Tools and Languaes Used-->
